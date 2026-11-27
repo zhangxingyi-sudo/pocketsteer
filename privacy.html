@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口袋编程 PocketSteer · 隐私政策</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
+<body><div class="wrap">
+<header><img src="icon.png" alt=""><div><h1>隐私政策</h1><p>口袋编程 PocketSteer（iPhone、iPad 与 Mac 伴侣程序）· 生效日期 2026 年 11 月 27 日</p></div></header>
+<nav><a href="./">帮助与支持</a><a href="en/privacy.html">English</a></nav>
+
+<section><h2>一句话</h2>
+<p>口袋编程只在你的手机和你自己的 Mac 之间传输数据。不需要账号，开发者不收集、不存储你的对话、代码或终端内容，也看不到这些内容。</p></section>
+
+<section><h2>我们不收集什么</h2>
+<ul>
+<li>不要求注册，不收集姓名、邮箱、手机号等个人信息。</li>
+<li>你的提示词、AI 回复、工具调用、代码和终端画面，只在你的设备和你的 Mac 之间加密传输，不经过、也不存储在开发者的服务器上。</li>
+<li>不包含广告、跨应用追踪或第三方统计分析工具。</li>
+</ul></section>
+
+<section><h2>连接与中继</h2>
+<ul>
+<li>能直连时（例如同一 Wi-Fi），手机与 Mac 直接建立端到端加密连接。</li>
+<li>不能直连时，加密数据会经过 iroh 中继服务器转发。中继无法解密内容，但作为转发节点，它能看到通信双方的 IP 地址、连接时间和数据包大小。</li>
+<li>目前默认使用开源项目 iroh 的运营方 number 0, Inc. 提供的公共中继（<code>*.iroh.link</code>），其条款见 <a href="https://www.iroh.computer/legal">iroh.computer/legal</a>。今后如启用开发者自建的中继，同样只转发加密数据，本政策会相应更新。</li>
+</ul></section>
+
+<section><h2>语音输入</h2>
+<p>只有你点麦克风按钮时才会使用麦克风。语音由 iPhone 系统在本机离线识别成文字，不会上传到开发者或任何云端语音服务；设备不支持离线识别时，App 会提示并停止听写，不会改用云端。</p></section>
+
+<section><h2>保存在你设备上的数据</h2>
+<ul>
+<li>手机上：已配对 Mac 的访问凭证和连接密钥保存在 iOS 钥匙串中，仅限本机，可用面容 ID / 触控 ID 或设备密码保护，不同步到 iCloud。</li>
+<li>Mac 上：已配对设备列表、访问凭证和连接密钥保存在你的用户目录中，仅本机可读。Mac 伴侣程序会在你同意后，向 Claude Code 的配置里加入事件通知（hook），只发送到本机。</li>
+<li>演示模式的数据只在内存中，退出演示即清除。</li>
+</ul></section>
+
+<section><h2>系统权限</h2>
+<ul>
+<li><b>相机</b>：只用于扫描 Mac 上的配对二维码。</li>
+<li><b>面容 ID / 触控 ID</b>：保护对已配对 Mac 的控制权限。</li>
+<li><b>本地网络</b>：在同一网络中查找你的 Mac。</li>
+<li><b>麦克风与语音识别</b>：只在你使用语音输入时，本机离线识别。</li>
+<li><b>通知</b>：配对 Mac 后经你同意开启，用于提醒审批和任务完成。</li>
+</ul></section>
+
+<section><h2>崩溃报告</h2>
+<p>App 不自行收集诊断数据。只有当你在 iOS「设置 → 隐私与安全性 → 分析与改进」中选择与开发者共享时，Apple 才会通过 App Store Connect 向开发者提供匿名崩溃报告，仅用于修复问题。</p></section>
+
+<section><h2>删除数据</h2>
+<p>在 App 设置中删除已配对的 Mac，或删除 App；在 Mac 伴侣程序的「设备管理」中撤销设备。由于开发者不保存你的数据，没有需要额外申请删除的内容。</p></section>
+
+<section><h2>儿童</h2>
+<p>本 App 面向开发者，不针对 13 岁以下儿童，也不会有意收集儿童信息。</p></section>
+
+<section><h2>变更与联系</h2>
+<p>本政策如有变更，会更新本页并修改生效日期。如有疑问，请在 <a href="https://github.com/zhangxingyi-sudo/pocketsteer/issues">GitHub 提交反馈</a>。</p></section>
+</div></body></html>

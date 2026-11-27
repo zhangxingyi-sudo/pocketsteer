@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PocketSteer · Privacy Policy</title><link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png"></head>
+<body><div class="wrap">
+<header><img src="../icon.png" alt=""><div><h1>Privacy Policy</h1><p>PocketSteer (iPhone, iPad and Mac companion) · Effective November 27, 2026</p></div></header>
+<nav><a href="./">Help &amp; Support</a><a href="../privacy.html">简体中文</a></nav>
+
+<section><h2>In short</h2>
+<p>PocketSteer only moves data between your phone and your own Mac. There is no account, and the developer does not collect, store, or have access to your conversations, code, or terminal output.</p></section>
+
+<section><h2>What we don't collect</h2>
+<ul>
+<li>No sign-up; no name, email, phone number or other personal information.</li>
+<li>Your prompts, AI replies, tool calls, code and terminal screens travel encrypted between your device and your Mac only. They never pass through or get stored on the developer's servers.</li>
+<li>No advertising, cross-app tracking, or third-party analytics.</li>
+</ul></section>
+
+<section><h2>Connections and relays</h2>
+<ul>
+<li>When possible (for example on the same Wi-Fi), your phone and Mac connect directly with end-to-end encryption.</li>
+<li>Otherwise, encrypted traffic is forwarded by an iroh relay. The relay cannot decrypt it, but as a forwarding node it can see both sides' IP addresses, connection times and packet sizes.</li>
+<li>By default PocketSteer uses public relays operated by number 0, Inc., the maintainers of the open-source iroh project (<code>*.iroh.link</code>); see <a href="https://www.iroh.computer/legal">iroh.computer/legal</a>. If developer-operated relays are added later, they will likewise only forward encrypted data, and this policy will be updated.</li>
+</ul></section>
+
+<section><h2>Voice input</h2>
+<p>The microphone is used only when you tap the dictation button. Speech is transcribed on your iPhone by the system's on-device recognizer and is never uploaded to the developer or any cloud speech service. If on-device recognition isn't available, dictation is refused rather than sent to the cloud.</p></section>
+
+<section><h2>Data stored on your devices</h2>
+<ul>
+<li>On your phone: credentials and connection keys for paired Macs are stored in the iOS Keychain, this device only, protected by Face ID / Touch ID or passcode, and not synced to iCloud.</li>
+<li>On your Mac: the paired-device list, credentials and connection keys are stored in your user folder, readable only on that Mac. With your consent, the Mac companion adds event hooks to Claude Code's settings; they only send to your own Mac.</li>
+<li>Demo Mode data lives in memory only and is discarded when you exit.</li>
+</ul></section>
+
+<section><h2>Permissions</h2>
+<ul>
+<li><b>Camera</b>: only to scan the pairing QR code on your Mac.</li>
+<li><b>Face ID / Touch ID</b>: protects control of your paired Macs.</li>
+<li><b>Local Network</b>: to find your Mac on the same network.</li>
+<li><b>Microphone &amp; Speech Recognition</b>: only for dictation, transcribed on-device.</li>
+<li><b>Notifications</b>: requested after you pair a Mac, to alert you about approvals and finished tasks.</li>
+</ul></section>
+
+<section><h2>Crash reports</h2>
+<p>The app does not collect diagnostics itself. Only if you choose to share with developers in iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements does Apple provide anonymized crash reports via App Store Connect, used solely to fix bugs.</p></section>
+
+<section><h2>Deleting data</h2>
+<p>Remove a paired Mac in the app's settings or delete the app; revoke devices in the Mac companion's “Manage Devices”. Since the developer keeps none of your data, there is nothing else to request deletion of.</p></section>
+
+<section><h2>Children</h2>
+<p>This app is intended for developers and is not directed at children under 13. We do not knowingly collect information from children.</p></section>
+
+<section><h2>Changes and contact</h2>
+<p>If this policy changes, we will update this page and its effective date. Questions? Please <a href="https://github.com/zhangxingyi-sudo/pocketsteer/issues">open an issue on GitHub</a>.</p></section>
+</div></body></html>
