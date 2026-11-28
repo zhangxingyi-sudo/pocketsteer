@@ -16,3 +16,6 @@ ul,ol{padding-left:22px;margin:6px 0}
 .muted{color:var(--ink2);font-size:14px}
 code{font-size:14px;background:var(--bg);padding:1px 6px;border-radius:6px}
 footer{color:var(--ink2);font-size:13px;margin-top:28px}
+
+.dl{display:inline-block;margin:8px 0 4px;padding:9px 16px;border-radius:10px;background:#D96B27;color:#fff!important;font-weight:600;text-decoration:none}
+.dl:hover{opacity:.9}
