@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PocketSteer · Privacy Policy</title><link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png"></head>
 <body><div class="wrap">
-<header><img src="../icon.png" alt=""><div><h1>Privacy Policy</h1><p>PocketSteer (iPhone, iPad and Mac companion) · Effective November 27, 2026</p></div></header>
+<header><img src="../icon.png" alt=""><div><h1>Privacy Policy</h1><p>PocketSteer (iPhone, iPad and Mac companion) · Effective November 28, 2026</p></div></header>
 <nav><a href="./">Help &amp; Support</a><a href="../privacy.html">简体中文</a></nav>
 
 <section><h2>In short</h2>
@@ -11,7 +11,7 @@
 <section><h2>What we don't collect</h2>
 <ul>
 <li>No sign-up; no name, email, phone number or other personal information.</li>
-<li>Your prompts, AI replies, tool calls, code and terminal screens travel encrypted between your device and your Mac only. They never pass through or get stored on the developer's servers.</li>
+<li>Your prompts, AI replies, tool calls, code and terminal screens travel encrypted between your device and your Mac only. They never pass through or get stored on the developer's servers. The only exception is a one-line summary in lock-screen notifications, which is end-to-end encrypted so the developer cannot read it either (see "Lock-screen notifications" below).</li>
 <li>No advertising, cross-app tracking, or third-party analytics.</li>
 </ul></section>
 
@@ -20,6 +20,14 @@
 <li>When possible (for example on the same Wi-Fi), your phone and Mac connect directly with end-to-end encryption.</li>
 <li>Otherwise, encrypted traffic is forwarded by an iroh relay. The relay cannot decrypt it, but as a forwarding node it can see both sides' IP addresses, connection times and packet sizes.</li>
 <li>By default PocketSteer uses public relays operated by number 0, Inc., the maintainers of the open-source iroh project (<code>*.iroh.link</code>); see <a href="https://www.iroh.computer/legal">iroh.computer/legal</a>. If developer-operated relays are added later, they will likewise only forward encrypted data, and this policy will be updated.</li>
+</ul></section>
+
+<section><h2>Lock-screen notifications</h2>
+<ul>
+<li>When you allow notifications, your phone gives its Apple push token and a per-Mac encryption key to your own Mac. They are stored only on your Mac and in your iOS Keychain, never in any account or database.</li>
+<li>When something needs your attention (an approval request or a finished task), your Mac encrypts the notification title and a short summary end-to-end (AES-256-GCM) and sends the ciphertext through a forwarding service operated by the developer on Cloudflare Workers to the Apple Push Notification service (APNs). Your phone decrypts it on-device.</li>
+<li>The forwarding service stores nothing: no push tokens, no notification contents, no logs, and no database. Neither the forwarding service, Cloudflare nor Apple can decrypt notification contents; as network services they can see the requesting IP address and time.</li>
+<li>You can turn off PocketSteer notifications anytime in iOS Settings → Notifications. Removing a device on your Mac also deletes its push token and key.</li>
 </ul></section>
 
 <section><h2>Voice input</h2>
@@ -38,7 +46,7 @@
 <li><b>Face ID / Touch ID</b>: protects control of your paired Macs.</li>
 <li><b>Local Network</b>: to find your Mac on the same network.</li>
 <li><b>Microphone &amp; Speech Recognition</b>: only for dictation, transcribed on-device.</li>
-<li><b>Notifications</b>: requested after you pair a Mac, to alert you about approvals and finished tasks.</li>
+<li><b>Notifications</b>: requested after you pair a Mac, for end-to-end encrypted lock-screen alerts about approvals and finished tasks.</li>
 </ul></section>
 
 <section><h2>Crash reports</h2>
