@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>PocketSteer Mac Updates</title>
+    <link>https://zhangxingyi-sudo.github.io/pocketsteer/appcast.xml</link>
+    <description>Most recent changes with links to updates.</description>
+    <language>en</language>
+    <item>
+      <title>Version 1.0.0 (12)</title>
+      <pubDate>Tue, 01 Dec 2026 07:28:35 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>口袋编程 Mac 构建 12：自动更新实测版本，含 Codex 周额度识别修复。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-12/PocketSteer-1.0.0-12.zip" length="45001637" type="application/octet-stream" sparkle:edSignature="Vh5RSElNa59FOOp71Ujp4pwuoO/fCzgPpry0GsqGS9+QzQ8+erTjFviJZuajqkAneNIOKXm/HZ8cM4EuT2mdDQ==" />
+    </item>
+  </channel>
+</rss>
