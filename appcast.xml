@@ -6,6 +6,15 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (15)</title>
+      <pubDate>Tue, 01 Dec 2026 15:26:02 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>关掉窗口后程序坞图标自动消失，口袋编程收进右上角菜单栏继续运行；程序坞右键「退出」和 ⌘Q 不再直接退出（彻底退出请用菜单栏里的「退出」）。用量监测改为逐家开启，开启前会提示风险，升级后需重新勾选。登录过期提示文案更清楚。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-15/PocketSteer-1.0.0-15.zip" length="45104633" type="application/octet-stream" sparkle:edSignature="2uNDmk+h8BBfRmXxVR9EjYHPdBYFuc2DDhZ8wFHnK8Zkkt8bbdwsYyI4i6AwPONs33ylA5tJduKpzRCkET4eCA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (14)</title>
       <pubDate>Tue, 01 Dec 2026 13:40:20 +0000</pubDate>
       <sparkle:version>14</sparkle:version>
