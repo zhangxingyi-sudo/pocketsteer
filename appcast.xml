@@ -6,6 +6,15 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (13)</title>
+      <pubDate>Tue, 01 Dec 2026 10:13:01 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>界面改版：主窗口改为左侧导航（概览 / 用量 / 设置），适配 13 寸屏；菜单栏下拉重新设计；⌘, 打开设置；关于窗口换新图标。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-13/PocketSteer-1.0.0-13.zip" length="45082492" type="application/octet-stream" sparkle:edSignature="HUFRHPacQSF6EI6V4Y5tHY1XVT0K2oz9n5vqQgaYPt9hkyvSuE2f8fLjXz7tVIkKjWcyuXDoktVLQhhQBVAFAA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (12)</title>
       <pubDate>Tue, 01 Dec 2026 07:28:35 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
