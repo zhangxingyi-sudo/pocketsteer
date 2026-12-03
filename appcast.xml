@@ -6,6 +6,15 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (16)</title>
+      <pubDate>Thu, 03 Dec 2026 01:46:38 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>界面精修：概览状态全部正常时合成一行「一切正常」，有问题才展开；代理钩子只统计你装了的 CLI。设置页统一为右侧开关，「服务运行方式」「日志」等收进「高级」。用量页卡片按行对齐，概览用量加进度条。修正设置说明错字。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-16/PocketSteer-1.0.0-16.zip" length="45124992" type="application/octet-stream" sparkle:edSignature="lGFZPVBQB8wVa1uev1I60kWGM/IeltLGBJmAf9lm3ZVx8aHDWfuadv0Q78+v21HH4X+PCLFdpNUXSNPsg1XsDw==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (15)</title>
       <pubDate>Tue, 01 Dec 2026 15:26:02 +0000</pubDate>
       <sparkle:version>15</sparkle:version>
