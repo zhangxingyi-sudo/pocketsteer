@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (22)</title>
+      <pubDate>Mon, 14 Dec 2026 18:14:10 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：Codex 对话在手机上显示为空（终端标题里带有其他助手的名字，或同一目录下有多个工作区时）。现在按进程直接对应终端和对话。</p>
+<p>改进：在 Codex 里开新对话后，旧对话不再被挂到别的工作区，发给旧对话的消息会提示已被替换。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-22/PocketSteer-1.0.0-22.zip" length="45258588" type="application/octet-stream" sparkle:edSignature="B0MEZFOM+E21DrXGHKpiVLFPOMsDJDAvHgJyYg9DIxlbri1AhVil3FTAZx+JRRqtq9W/P+gXtCas/PEAlm28Cg==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (21)</title>
       <pubDate>Mon, 14 Dec 2026 15:16:20 +0000</pubDate>
       <sparkle:version>21</sparkle:version>
