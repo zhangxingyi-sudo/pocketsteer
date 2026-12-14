@@ -6,6 +6,18 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (21)</title>
+      <pubDate>Mon, 14 Dec 2026 15:16:20 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新增：在手机对话页切换模型和推理强度，显示上下文用量（Claude、Codex）。</p>
+<p>新增：本地 MCP 网关（测试版），一次登录，各助手共用。</p>
+<p>改进：手机断线重连后自动同步待审批，已失效的审批不再显示。</p>
+<p>修复：Codex 对话不更新、历史一直加载；手机偶尔误报「发送失败」。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-21/PocketSteer-1.0.0-21.zip" length="45251715" type="application/octet-stream" sparkle:edSignature="jWswPL+GvlF3oyjoVo/qugGcDo+iF7r/G16hkkjJmkVq2N1WZhurgugyzGQlQFzmkMb3ezFMsFUEpFGRD0PvBA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (20)</title>
       <pubDate>Thu, 10 Dec 2026 12:40:10 +0000</pubDate>
       <sparkle:version>20</sparkle:version>
