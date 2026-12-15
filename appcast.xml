@@ -6,6 +6,15 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (23)</title>
+      <pubDate>Tue, 15 Dec 2026 06:59:59 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：在手机上切换 Claude 模型后，Mac 终端弹出的「Switch model?」确认框没人处理，后续消息发不出去。现在手机发起的切换会自动确认。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-23/PocketSteer-1.0.0-23.zip" length="45261704" type="application/octet-stream" sparkle:edSignature="AHjj4PsmUVU0X1Q1nvpJAJtpHAl0T1U8sTBWdoWnoo+fPU8UjGJgXAy0y201Vdbd243/XBceBI8sMznUswmUDw==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (22)</title>
       <pubDate>Mon, 14 Dec 2026 18:14:10 +0000</pubDate>
       <sparkle:version>22</sparkle:version>
