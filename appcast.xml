@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (25)</title>
+      <pubDate>Wed, 16 Dec 2026 16:56:37 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：Claude Code 使用浅色主题时，从手机发出的第一条消息发不出去。</p>
+<p>修复：刚打开、还没说过话的 Claude 会话，在口袋编程重启后，手机聊天页没有输入框。</p>
+<p>改进：同一个终端里换了新对话后，减少消息和历史串到别的对话的情况。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-25/PocketSteer-1.0.0-25.zip" length="45265973" type="application/octet-stream" sparkle:edSignature="vgd0vyT6IJsWkWRcRlTJ6nPKgDLEnpcnsCNQfxw76ifjBpx9ZpxZSewdmvdQvzO+3C7+mNuU4WsHHp81HJbwBQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (24)</title>
       <pubDate>Wed, 16 Dec 2026 14:51:01 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
