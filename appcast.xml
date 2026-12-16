@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (24)</title>
+      <pubDate>Wed, 16 Dec 2026 14:51:01 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：刷新 MCP 服务登录时如果网络短暂断开，会被误判为登录失效，需要重新登录。现在会保留登录，稍后自动重试。</p>
+<p>修复：刷新途中退出登录或重新登录时，旧的刷新结果不再覆盖当前登录状态。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-24/PocketSteer-1.0.0-24.zip" length="45262400" type="application/octet-stream" sparkle:edSignature="inNaHVepb5EJZZGwfNHDf8xDikKByGEwJGQHfTzFt3BKlTuk/PIWpYvfH00DIC6/48xUPQksHl6aGAooL1w7DA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (23)</title>
       <pubDate>Tue, 15 Dec 2026 06:59:59 +0000</pubDate>
       <sparkle:version>23</sparkle:version>
