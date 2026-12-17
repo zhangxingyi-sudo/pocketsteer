@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (26)</title>
+      <pubDate>Thu, 17 Dec 2026 03:32:37 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新增：设置里的 MCP 服务可以检查 Claude Code 和 Grok 能不能连上本机网关。被 LuLu 等防火墙拦截时，会列出需要放行的程序、地址和端口。</p>
+<p>修复：其他 MCP 服务的名称带空格时，Grok 的状态显示「未知」。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-26/PocketSteer-1.0.0-26.zip" length="45319265" type="application/octet-stream" sparkle:edSignature="RRjhFUA+dKdPTCBqyLvPkzA/iMTec7aWDjXrkoKjJ3vwVz548ev4LpBhOANid97J2VLhqinKo8lq9/BZZEpzDQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (25)</title>
       <pubDate>Wed, 16 Dec 2026 16:56:37 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
