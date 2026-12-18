@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (27)</title>
+      <pubDate>Fri, 18 Dec 2026 01:37:37 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：监督模式关闭时，PocketSteer 不再替 Claude Code 和 Grok 自动放行命令，它们会照常弹出自己的权限确认。</p>
+<p>修复：监督模式下手机一直没回应时，命令会在超时后被拒绝，不会直接执行。</p>
+<p>修复：在 Mac 上允许配对后，「添加设备」二维码窗口会自动关闭，包括重新配对同一台设备。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-27/PocketSteer-1.0.0-27.zip" length="45344084" type="application/octet-stream" sparkle:edSignature="+6E7tPO2wS7tZOaIVyD4BUafGifqpWrwqJzlVRNwDTkVGFDVrB7W8w/V2bJK4DmpIA63yKeJK0x2knwW7BweCg==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (26)</title>
       <pubDate>Thu, 17 Dec 2026 03:32:37 +0000</pubDate>
       <sparkle:version>26</sparkle:version>
