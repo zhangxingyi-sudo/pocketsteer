@@ -6,6 +6,19 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (30)</title>
+      <pubDate>Fri, 18 Dec 2026 10:37:04 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>改进：手机端可以按 Agent（Claude、Codex 等）筛选会话；子任务收进父会话下面。</p>
+<p>改进：区分「运行中」和「有新回复未读」，打开会话后自动标为已读，并清掉 Mac 上对应的通知。</p>
+<p>修复：会话标题和内容对不上；消息只发到会话自己所在的终端，找不到可靠终端时会提示而不是发错地方。</p>
+<p>改进：终端在等你确认（信任文件夹、选项菜单）时，手机上会显示「等待操作」。</p>
+<p>安全：Codex 命令审批在终端画面有任何不确定时不再自动放行，会提示到终端确认。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-30/PocketSteer-1.0.0-30.zip" length="45391893" type="application/octet-stream" sparkle:edSignature="GtM4RyWxBxS/JaOY9jLhDYXhkKXX8dYDkNtfoT1vCJivEPYleSZEmloVS+2PsuYH4/qQoYNUnMd+6xf8LjztDw==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (29)</title>
       <pubDate>Fri, 18 Dec 2026 07:27:36 +0000</pubDate>
       <sparkle:version>29</sparkle:version>
