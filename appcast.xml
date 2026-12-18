@@ -6,6 +6,18 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (31)</title>
+      <pubDate>Fri, 18 Dec 2026 16:39:18 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新功能：cmux 里运行的 agy 和 Grok 会话在手机上也有「对话」模式，能看对话记录、直接发消息。</p>
+<p>安全：给 agy、Grok 发消息前会实时确认终端前台就是这个会话的进程，确认不了就提示，不会发到 shell 或别的程序。</p>
+<p>修复：Grok 会话不再显示同目录下其他 Claude 会话的内容；旧版本留下的错误记录会自动清理。</p>
+<p>修复：Codex 回合结束时「任务完成」只显示一条。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-31/PocketSteer-1.0.0-31.zip" length="45430690" type="application/octet-stream" sparkle:edSignature="zs/G/xAKb5LXUbKW+HQ0eFoKZyhBJStmV4CKxwXWP7FNumgHuDsFpBWfHHQ2DMeXS4p9T15+PWCX8YW0VmkmDQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (30)</title>
       <pubDate>Fri, 18 Dec 2026 10:37:04 +0000</pubDate>
       <sparkle:version>30</sparkle:version>
