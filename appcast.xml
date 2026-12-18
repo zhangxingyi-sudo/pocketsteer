@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (29)</title>
+      <pubDate>Fri, 18 Dec 2026 07:27:36 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>改进：定时任务（claude -p、codex exec）产生的会话在手机上默认隐藏，可在设置里打开「显示定时任务会话」。</p>
+<p>改进：不在 cmux 里运行的会话收进「其他会话」分组，可以从手机隐藏；隐藏后审批照常送达。</p>
+<p>修复：回复结束后的元数据事件不再把会话重新标成运行中；有待审批时不会被标成空闲。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-29/PocketSteer-1.0.0-29.zip" length="45368045" type="application/octet-stream" sparkle:edSignature="3LMD3ZLp0uuQ+ykBksYwEIsNXdCvmKYF0vT1N/uO9q5shQE503IcFfYTay9nXv1gNIilvUE7y6J02T6oPcl1CQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (28)</title>
       <pubDate>Fri, 18 Dec 2026 02:10:34 +0000</pubDate>
       <sparkle:version>28</sparkle:version>
