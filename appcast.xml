@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (28)</title>
+      <pubDate>Fri, 18 Dec 2026 02:10:34 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：从手机关闭 cmux 工作区时，只处理属于这个工作区的审批和终端，不会误拒同一目录下其他终端的审批，也不会关掉从手机新建的会话。</p>
+<p>修复：配对二维码被新的二维码替换或在 Mac 上被拒绝后，窗口会提示重新生成，不再显示已失效的二维码。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-28/PocketSteer-1.0.0-28.zip" length="45350996" type="application/octet-stream" sparkle:edSignature="Q/Oc9MUZ4uvK4IFWeHtRBIHf321OKFQ8ccXZ2JG5En3+iGuSs32B+YbUW3kwfjIEOBwVooVI8/tv+ahYqzJ3DA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (27)</title>
       <pubDate>Fri, 18 Dec 2026 01:37:37 +0000</pubDate>
       <sparkle:version>27</sparkle:version>
