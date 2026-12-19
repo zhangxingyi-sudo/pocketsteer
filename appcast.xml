@@ -6,6 +6,18 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (32)</title>
+      <pubDate>Sat, 19 Dec 2026 08:56:10 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>变更：agy、Codex、Grok 在终端里弹出确认框时，手机只推提醒，不再在手机上直接作答。点提醒打开对应终端，看着完整画面用终端页按键回答，避免按错。</p>
+<p>隐私：推送、锁屏和手表上的提醒只显示「某某正在终端等你确认」，不带命令原文。</p>
+<p>新建会话：遇到文件夹信任确认时，手机会提示先在终端确认。</p>
+<p>修复：agy 会话列表摘要只取明确的对话内容；回合结束、停止后会话状态能正确回到空闲。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-32/PocketSteer-1.0.0-32.zip" length="45461486" type="application/octet-stream" sparkle:edSignature="zRWy5rUTZ/zDLe77GO4H77fecUCNxkla+fZQFU/e5WavoQkCIznFD6GGwLClX+oopReWqEtJBbV4IqGWTQreDw==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (31)</title>
       <pubDate>Fri, 18 Dec 2026 16:39:18 +0000</pubDate>
       <sparkle:version>31</sparkle:version>
