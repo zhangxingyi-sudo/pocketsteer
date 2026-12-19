@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (33)</title>
+      <pubDate>Sat, 19 Dec 2026 12:58:34 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：agy 的确认框还在等你，手机上的提醒却提前消失。现在会一直保留到你在终端处理完。</p>
+<p>修复：终端窗口较窄、命令较长时，agy 的确认框没有推送提醒。</p>
+<p>修复：在手机上按停止后，Claude 会话仍显示「运行中 / 思考中」。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-33/PocketSteer-1.0.0-33.zip" length="45466192" type="application/octet-stream" sparkle:edSignature="FcI9rXgFmMXVYVxVeojnl0+GJOvYtu6l8Bg/sGA3W+6dBYJQQBYMN7KVPWhyOFoyWnCuE6VN9DtsvFbARQjHCg==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (32)</title>
       <pubDate>Sat, 19 Dec 2026 08:56:10 +0000</pubDate>
       <sparkle:version>32</sparkle:version>
