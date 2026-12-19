@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (34)</title>
+      <pubDate>Sat, 19 Dec 2026 17:09:36 +0000</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新增：支持在手机上置顶工作区。需要更新手机 App 才能看到置顶按钮，置顶状态和 Mac 上的 cmux 同步。</p>
+<p>改进：已置顶的工作区要先取消置顶才能关闭，手机上会给出提示。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-34/PocketSteer-1.0.0-34.zip" length="45469691" type="application/octet-stream" sparkle:edSignature="wScJrWLsXBk9w5moWy/1/wMyIFEGujJx48RCkjh5mRVvIJy7uVHACz9YDw/xwRwJBy4JwlxYRSflIaaSnGmKBg==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (33)</title>
       <pubDate>Sat, 19 Dec 2026 12:58:34 +0000</pubDate>
       <sparkle:version>33</sparkle:version>
