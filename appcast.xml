@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (35)</title>
+      <pubDate>Sun, 20 Dec 2026 15:28:26 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复：有些 Mac 上已经登录的 AGY 会被当成「未登录」，用量开关点不动。</p>
+<p>改进：没检测到登录时，点用量开关会告诉你怎么登录，旁边可以「重新检测」；登录后切回口袋编程也会自动重新检测。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-35/PocketSteer-1.0.0-35.zip" length="45483378" type="application/octet-stream" sparkle:edSignature="YgtsBvwikCj21rUOTWRPRg4jrPf9dX0m9GLBqKVfhC3gJdDj03pd6e8e2o8CiehRPsQ5/Ivk2JDXRQWmFqU1BA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (34)</title>
       <pubDate>Sat, 19 Dec 2026 17:09:36 +0000</pubDate>
       <sparkle:version>34</sparkle:version>
