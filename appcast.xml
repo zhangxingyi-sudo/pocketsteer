@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (36)</title>
+      <pubDate>Mon, 21 Dec 2026 11:36:35 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新增：MCP 服务支持「访问令牌」登录（如 GitHub 个人访问令牌），令牌只存在本机网关里；令牌失效时会提示，点「更新令牌」重新粘贴即可。</p>
+<p>改进：MCP 服务列表默认折叠，一行显示登录状态和已接入的 Agent 数量，有 Agent 连接异常时会出现橙点；展开后查看每个 Agent 的情况。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-36/PocketSteer-1.0.0-36.zip" length="45516399" type="application/octet-stream" sparkle:edSignature="3q15fTgVzgbExP/79ImxzJvCiLA3OezVP1i5JjYr3JQgM3PvETwA4+SUypoW193fUVtx6jvux570mYe8fJnFDA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (35)</title>
       <pubDate>Sun, 20 Dec 2026 15:28:26 +0000</pubDate>
       <sparkle:version>35</sparkle:version>
