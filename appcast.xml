@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (37)</title>
+      <pubDate>Mon, 21 Dec 2026 17:20:28 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>MCP 服务支持手动填写 OAuth 客户端：Google Search Console 等不支持自动注册的服务，现在可以填入自己创建的 Client ID 和 Secret 后登录，并自动续期。</p>
+<p>修复登录过程中删除或重新登录服务时的若干状态问题，错误提示不再包含上游原文。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-37/PocketSteer-1.0.0-37.zip" length="45549191" type="application/octet-stream" sparkle:edSignature="xssZwdDk43KF2kjrRiMZGwAsqi9iaR+3xP/ncGNuGSIAdr0StcouZckyyNbYlpPJzDSkr2O6K/2ENIFg0IzoBQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (36)</title>
       <pubDate>Mon, 21 Dec 2026 11:36:35 +0000</pubDate>
       <sparkle:version>36</sparkle:version>
