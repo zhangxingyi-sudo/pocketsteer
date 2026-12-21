@@ -1,0 +1,12 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/android-1.0.2-3/PocketSteer-Android-1.0.2-3.apk",
+  "sha256": "cb1c5b2c592cc8d6792d3de577e1ae0327e112d00acc11ecbb642754c72e0382",
+  "size": 69359810,
+  "minSdk": 29,
+  "notes": {
+    "zh": "新增 App 内检查更新：以后有新版本会提示，点一下就能更新。",
+    "en": "Adds in-app update checks: new versions show up here and install with one tap."
+  }
+}
