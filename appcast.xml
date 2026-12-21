@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (38)</title>
+      <pubDate>Mon, 21 Dec 2026 21:11:05 +0000</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新增 DeepSeek Harness 接入：在「Agent 接入」里一键安装 PocketSteer 插件（需先退出 DeepSeek Harness），之后可以在手机上新建、查看和审批 DeepSeek 会话。</p>
+<p>插件安装和卸载失败时会自动恢复原配置，并保留备份。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-38/PocketSteer-1.0.0-38.zip" length="45665209" type="application/octet-stream" sparkle:edSignature="DeI+reEr4OMQIZdOE9uB0Gw6b0PYDIwrDo/QVT0rIiZzdhy3WDHPXQKRRsL8/iklBOSEXJc51NWa3JibZDB0BA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (37)</title>
       <pubDate>Mon, 21 Dec 2026 17:20:28 +0000</pubDate>
       <sparkle:version>37</sparkle:version>
