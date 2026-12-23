@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (41)</title>
+      <pubDate>Wed, 23 Dec 2026 14:19:23 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>配合 iOS 1.0.0 构建 27，可在对话中刷新 Claude Code、Codex、Agy、Grok 的模型列表。可选模型取决于所连 Mac 上的工具版本和账号。</p>
+<p>DeepSeek Harness 支持按会话切换模型和推理强度。请先退出 DeepSeek Harness，在 Mac 端「Agent 接入」中安装或重新安装插件，再打开 DeepSeek Harness。</p>
+<p>修复切换助手后对话模式偶尔不可用的问题。新增自建中继选项，原有连接方式默认不变。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-41/PocketSteer-1.0.0-41.zip" length="45707911" type="application/octet-stream" sparkle:edSignature="CcGnzQT2OAQV9gpHEkLeYdeQp603xCcYZoX42YB2vrIJJLt0MIBfpAwzAdkqJDg7jYPGSLlfZVDwkcANNiwmCA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (38)</title>
       <pubDate>Mon, 21 Dec 2026 21:11:05 +0000</pubDate>
       <sparkle:version>38</sparkle:version>
