@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (43)</title>
+      <pubDate>Thu, 24 Dec 2026 01:28:55 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>口袋编程现在会自动检查并更新已启用的 DeepSeek Harness 插件。DSH 空闲时可直接加载新版，遇到任务运行或等待审批会稍后重试。DSH 未运行时，插件会在下次启动时生效。</p>
+<p>热更新后会核对实际运行的插件版本，加载失败时尝试恢复旧版。更新状态可在「设置」的 DeepSeek Harness 区域查看。</p>
+<p>本版包含 pocketsteer-dsh 0.2.2。已停用的插件会保持停用。如需恢复接入，请先在 DSH 的插件管理中启用 pocketsteer-dsh。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-43/PocketSteer-1.0.0-43.zip" length="45773511" type="application/octet-stream" sparkle:edSignature="kSOFOcGJiKb9mmQB0qSim6twJE0FOKaZfNgsG+56/n2NclZOgQfg7OCba+aRFsneNPbPhBANBGqC2dd1k6ZvDQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (42)</title>
       <pubDate>Thu, 24 Dec 2026 00:55:42 +0000</pubDate>
       <sparkle:version>42</sparkle:version>
