@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (42)</title>
+      <pubDate>Thu, 24 Dec 2026 00:55:42 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复 DeepSeek Harness 0.3 中无法读取模型列表、切换模型的问题，保留对旧版接口的支持。</p>
+<p>更新插件到 0.2.1：若 DSH 的插件管理中显示 pocketsteer-dsh 已停用，请先启用它。完全退出 DSH 后，打开口袋编程「设置」，展开 DeepSeek Harness，点「重新安装」（首次使用点「安装」），完成后重新打开 DSH。</p>
+<p>后台查询模型和检查 MCP 连接时优先使用应用自带的 Node。检查 Claude Code 的 MCP 连接时不再触发会话脚本，减少意外弹出的「文稿」访问请求。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-42/PocketSteer-1.0.0-42.zip" length="45710123" type="application/octet-stream" sparkle:edSignature="ek0h6hoHuaP6vbs3uiPFIGANMNxXS9bkIKU/guzWVvnxjdLl8r3smxWQkBKLahVc/GiZJ4+G80cC2w+TEVbhAw==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (41)</title>
       <pubDate>Wed, 23 Dec 2026 14:19:23 +0000</pubDate>
       <sparkle:version>41</sparkle:version>
