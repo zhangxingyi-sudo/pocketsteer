@@ -6,6 +6,16 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (45)</title>
+      <pubDate>Fri, 25 Dec 2026 15:19:44 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复新版 AGY（Antigravity 1.6+）切换到统一认证后，「用量监测」无法识别登录状态的问题。</p>
+<p>现在同时兼容新版统一认证（钥匙串 <code>gemini / antigravity-unified</code> 及本地回退文件 <code>~/.gemini/antigravity-cli/antigravity-oauth-token-unified</code>）与旧版认证，优先读取统一认证并在需要时自动回退，保持不读密钥的轻量检测方式。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-45/PocketSteer-1.0.0-45.zip" length="45785091" type="application/octet-stream" sparkle:edSignature="+/MfZ/v2+PonAeskt0lCoWAPImcIAtumHGkScrn+oDJdwrKR1HgssiS3hewrQ1WaEmuOD65l2VuJk3Q+KcdeDA==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (44)</title>
       <pubDate>Fri, 25 Dec 2026 14:11:10 +0000</pubDate>
       <sparkle:version>44</sparkle:version>
