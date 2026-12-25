@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/android-1.0.3-4/PocketSteer-Android-1.0.3-4.apk",
-  "sha256": "2dde480cfc36e105fa6b1a4e3b5a0e497b1a357c240bbba97e7cf98fd0417110",
-  "size": 69499162,
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/android-1.0.4-5/PocketSteer-Android-1.0.4-5.apk",
+  "sha256": "57c8f7c8e7b1cc85a28db2c1646fc73fcd0b1253a80c033b45184a7d715da308",
+  "size": 69728156,
   "minSdk": 29,
   "notes": {
-    "zh": "新增 DeepSeek Harness 支持：可以在手机上新建、查看和审批 DeepSeek 会话。审批卡显示完整参数，消息不再重复或丢失。",
-    "en": "Adds DeepSeek Harness support: create, follow and approve DeepSeek sessions from your phone. Approval cards show full tool input; messages no longer duplicate or drop."
+    "zh": "修复 AGY 对话模式短暂断联跳回终端的问题；修复上翻阅读历史消息被新消息拉回底部，并支持下拉加载更多历史；新增自建 iroh 中继节点设置（默认关闭）。",
+    "en": "Preserves AGY chat mode across brief detaches; keeps your scroll position while reading older messages and expands pull-to-refresh history; adds optional custom iroh relay settings (off by default)."
   }
 }

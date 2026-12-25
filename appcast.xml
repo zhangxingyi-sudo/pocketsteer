@@ -6,6 +6,17 @@
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0 (44)</title>
+      <pubDate>Fri, 25 Dec 2026 14:11:10 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>修复 AGY 对话模式在空闲或运行中突然掉绑、跳回终端且找不到对话入口的问题。</p>
+<p>Bridge 现在通过排他锁（presence lock）稳定识别空闲与活跃的 AGY 会话，避免子 Agent 打开独立会话文件时引发歧义或误绑，并补齐所有终端进程查询的 <code>LC_ALL=C</code> 编码一致性（修复含中文命令行的会话识别）。</p>
+<p>建议同步更新 iOS（TestFlight 构建 29）或 Android（1.0.4）客户端以获得完整的断联延续体验。</p>]]></description>
+      <enclosure url="https://github.com/zhangxingyi-sudo/pocketsteer/releases/download/mac-build-44/PocketSteer-1.0.0-44.zip" length="45784500" type="application/octet-stream" sparkle:edSignature="qU3hSo2EXfWnCu/8NVOLvHRJiT6C7JxsXJ0NkNkq2WZYK71fnCp5h6TxSpPxNvSK96n3e/a9dDIgzqaWqz/gAw==" />
+    </item>
+    <item>
       <title>Version 1.0.0 (43)</title>
       <pubDate>Thu, 24 Dec 2026 01:28:55 +0000</pubDate>
       <sparkle:version>43</sparkle:version>
